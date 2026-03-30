@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Information — index</title>
+<style>
+  :root {
+    --bg: #eef1f4;
+    --card: #fff;
+    --border: #b6bcc4;
+    --head: #1f2328;
+    --accent: #0550ae;
+    --muted: #59636e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--head);
+    background: var(--bg);
+    padding: 16px;
+    max-width: 56rem;
+    margin-inline: auto;
+  }
+  h1 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 4px;
+  }
+  .lead {
+    color: var(--muted);
+    margin: 0 0 20px;
+    font-size: 0.95rem;
+  }
+  .wrap {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: #f6f8fa;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  tr:last-child td { border-bottom: none; }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  a:hover { text-decoration: underline; }
+  code {
+    font-family: ui-monospace, "Cascadia Code", "Segoe UI Mono", monospace;
+    font-size: 12px;
+    background: #f6f8fa;
+    padding: 2px 6px;
+    border-radius: 4px;
+    border: 1px solid var(--border);
+  }
+  .path { word-break: break-all; }
+  footer {
+    margin-top: 20px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+  <h1>Documents in this site</h1>
+  <p class="lead">Relative links work on <a href="https://pages.github.com/">GitHub Pages</a> when these files sit at the root of the published branch (often <code>main</code> / <code>gh-pages</code>).</p>
+
+  <div class="wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>File</th>
+          <th>Open</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="path"><code>2024_MC.html</code></td>
+          <td><a href="2024_MC.html">Open</a></td>
+          <td>Final cases (multiple-choice).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer>
+    Push this folder as the repository root (or enable Pages for the folder that contains these files). Project site URL: <code>https://&lt;user&gt;.github.io/&lt;repo&gt;/</code>
+  </footer>
+</body>
+</html>
